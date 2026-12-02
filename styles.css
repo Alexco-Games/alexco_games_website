@@ -7,6 +7,11 @@ body {
     min-height: 100vh;
     margin: 0;
     grid-template-rows: 1fr auto;
+    font-family: Verdana, sans-serif;
+}
+
+.invert {
+    filter: invert(1);
 }
 
 footer {
@@ -38,7 +43,7 @@ footer img {
     opacity: 100%;
 }
 
-nav {
+footer nav {
     display: inline;
     margin: 0;
     text-align: center;
@@ -52,10 +57,6 @@ footer img:hover {
     opacity: 70%;
 }
 
-
-.invert {
-    filter: invert(1);
-}
 
 .copyright {
     color: white;
