@@ -1,0 +1,63 @@
+:root {
+    --footer-bg: #333333;
+}
+
+body {
+    display: grid;
+    min-height: 100vh;
+    margin: 0;
+    grid-template-rows: 1fr auto;
+}
+
+footer {
+    flex-direction: row;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--footer-bg);
+    padding: 0.5rem 1rem;
+    align-items: center;
+}
+
+
+footer ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    justify-content: end;
+
+    display: flex;
+    gap: 1.5rem;
+}
+
+footer img {
+    display: block;
+    width: 32px;
+    height: 32px;
+
+    opacity: 100%;
+}
+
+nav {
+    display: inline;
+    margin: 0;
+    text-align: center;
+}
+
+footer a {
+    display: block;
+}
+
+footer img:hover {
+    opacity: 70%;
+}
+
+
+.invert {
+    filter: invert(1);
+}
+
+.copyright {
+    color: white;
+    display: inline;
+}
