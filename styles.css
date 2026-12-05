@@ -10,6 +10,95 @@ body {
     font-family: Verdana, sans-serif;
 }
 
+
+.carousel * {
+    box-sizing: border-box;
+    /* make every element width include padding and border */
+}
+
+
+.carousel ul {
+    width: 100vw;
+    height: 300px;
+    padding: 20px;
+    display: flex;
+    gap: 4vw;
+}
+
+.carousel li {
+    list-style-type: none;
+    background-color: #eeeeee;
+    border: 1px solid #dddddd;
+    padding: 20px;
+
+    flex: 0 0 100%;
+    /* don't grow, shrink and use 100% parent*/
+}
+
+.carousel li:nth-child(even) {
+    background-color: cyan;
+}
+
+.carousel ul {
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+}
+
+.carousel li {
+    scroll-snap-align: center;
+}
+
+.carousel ul::scroll-button(*) {
+    border: 0;
+    font-size: 2rem;
+    background: none;
+    color: black;
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.carousel ul::scroll-button(*):hover,
+.carousel ul::scroll-button(*):focus {
+    opacity: 1;
+}
+
+.carousel ul::scroll-button(*):active {
+    translate: 1px 1px;
+}
+
+.carousel ul::scroll-button(*):disabled {
+    opacity: 0.2;
+    cursor: unset;
+}
+
+.carousel ul::scroll-button(left) {
+    content: "◄" / "Previous";
+}
+
+.carousel ul::scroll-button(right) {
+    content: "►" / "Next";
+}
+
+.carousel ul {
+    anchor-name: --my-carousel;
+}
+
+.carousel ul::scroll-button(*) {
+    position: relative;
+    position-anchor: --my-carousel;
+}
+
+.carousel ul::scroll-button(left) {
+    right: calc(anchor(left) - 70px);
+    bottom: calc(anchor(top) + 13px);
+}
+
+.carousel ul::scroll-button(right) {
+    left: calc(anchor(right) - 70px);
+    bottom: calc(anchor(top) + 13px);
+}
+
+
 .invert {
     filter: invert(1);
 }
