@@ -5,11 +5,13 @@ document.querySelectorAll('.copyright').forEach((element) =>
 // carousel code (js, css): https://stackoverflow.com/a/75597468
 class Carousel {
     constructor(element) {
+        this.carousel_navigation = element.appendChild(document.createElement("nav"));
+        this.carousel_navigation.classList.add('carousel-navigation');
+        this.dots = undefined;
         // Retrieve every elements needed by the carousel (arrows, dots, ...)
         this.content = element.querySelector(".carousel-content");
         this.arrowLeft = element.querySelector(".carousel-arrow-left");
         this.arrowRight = element.querySelector(".carousel-arrow-right");
-        this.dots = element.querySelector(".carousel-navigation").children;
         // The index of the current active element of the carousel
         this.activeElement = 0;
     }
@@ -36,8 +38,26 @@ class Carousel {
         //this.arrowRight.classList.toggle("carousel-arrow-disabled", this.activeElement === this.dots.length - 1);
     }
 
+    create_dots() {
+        const dot_count = this.content.children.length - getComputedStyle(document.documentElement).getPropertyValue('--carousel-elem');
+
+        const el = document.createElement("div");
+        el.classList.add("carousel-dot-active", "carousel-dot");
+        this.carousel_navigation.appendChild(el);
+
+
+
+        for (let i = 0; i < dot_count; i++) {
+            const el = document.createElement("div");
+            el.classList.add("carousel-dot");
+            this.carousel_navigation.appendChild(el);
+        }
+        this.dots = this.carousel_navigation.children;
+    }
     // This function will register and required event listeners
     addEventListeners() {
+        this.create_dots();
+
         for (let i = 0; i < this.dots.length; i++)
             this.dots[i].addEventListener("click", () => this.activateElement(i));
 
