@@ -16,21 +16,34 @@
     <p> Stay tuned for any updates! </p>
 
     <nav class="carousel">
-      <ul>
-        <li data-accName="Item 1">
-          <h2>Page 1</h2>
-        </li>
-        <li data-accName="Item 2">
-          <h2>Page 2</h2>
-        </li>
-        <li data-accName="Item 3">
-          <h2>Page 3</h2>
-        </li>
-        <li data-accName="Item 4">
-          <h2>Page 4</h2>
-        </li>
-      </ul>
+      <div class="carousel-main">
+        <!-- Removed class carousel-arrow-disabled because we can cycle -->
+        <!--<div class="carousel-arrow carousel-arrow-disabled carousel-arrow-left"></div>-->
+        <div class="carousel-arrow carousel-arrow-left"></div>
+        <div class="carousel-content">
+          <div class="my-card">1/6</div>
+          <div class="my-card">2/6</div>
+          <div class="my-card">3/6</div>
+          <div class="my-card">4/6</div>
+          <div class="my-card">5/6</div>
+          <div class="my-card">6/6</div>
+          <div class="my-card">7/6</div>
+          <div class="my-card">8/6</div>
+        </div>
+        <div class="carousel-arrow carousel-arrow-right"></div>
+      </div>
+      <nav class="carousel-navigation">
+        <!-- Insert the same number of dots here -->
+        <div class="carousel-dot carousel-dot-active"></div>
+        <div class="carousel-dot"></div>
+        <div class="carousel-dot"></div>
+        <div class="carousel-dot"></div>
+        <div class="carousel-dot"></div>
+        <div class="carousel-dot"></div>
+        <div class="carousel-dot"></div>
+      </nav>
     </nav>
+
 
   </main>
 
