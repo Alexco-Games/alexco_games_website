@@ -17,7 +17,10 @@ function addHeaderAndFooter() {
 
     const header = document.createElement("header");
     header.innerHTML = `
-    The header! <br>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+    </nav>
     `;
 
     document.body.insertBefore(header, document.body.firstChild);
