@@ -1,0 +1,44 @@
+function addCss(fileName) {
+
+    var head = document.head;
+    var link = document.createElement("link");
+
+    link.type = "text/css";
+    link.rel = "stylesheet";
+    link.href = fileName;
+
+    head.appendChild(link);
+}
+function addHeaderAndFooter() {
+
+    const header = document.createElement("header");
+    header.innerHTML = `
+    The header! <br>
+    `;
+
+    document.body.insertBefore(header, document.body.firstChild);
+
+
+
+    const footer = document.createElement("footer");
+    footer.innerHTML = `
+    <p class="copyright"> @ Copyright Alexco Games </p>
+    <nav>
+      <ul>
+        <li> <a target="_blank" rel="noopener noreferrer" href="mailto:contact@alexcogames.com"><img class="invert"
+              src="images/external_sites/email_icon.svg" alt="Email icon" /></a></li>
+        <li> <a href="https://store.steampowered.com/curator/45637469">
+            <img src="images/external_sites/Steam_icon_logo.svg" alt="Steam logo" /></a></li>
+      </ul>
+    </nav>`
+
+    document.addEventListener("DOMContentLoaded", () => {
+        document.body.appendChild(footer);
+    });
+
+
+}
+
+
+addCss('global/global.css');
+addHeaderAndFooter()

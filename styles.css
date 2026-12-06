@@ -2,25 +2,18 @@
     --footer-bg: #333333;
     --carousel-elem: 3;
     --carousel-width: calc(100vw - 200px);
-    --carousel-height: 200px;
-}
-
-body {
-    display: grid;
-    min-height: 100vh;
-    margin: 0;
-    grid-template-rows: 1fr auto;
-    font-family: Verdana, sans-serif;
+    --carousel-element-width: 200px;
+    --carousel-element-height: 200px;
 }
 
 .my-card {
     /* Your custom style for the inner elements */
     width: calc((var(--carousel-width) - ((var(--carousel-elem) - 1) * 50px)) / var(--carousel-elem));
-    height: var(--carousel-height);
+    height: var(--carousel-element-height);
     background: rebeccapurple;
     color: white;
     text-align: center;
-    line-height: var(--carousel-height);
+    line-height: var(--carousel-element-height);
     max-width: 100%;
     max-height: 100%;
     /* center the text vertically*/
@@ -116,53 +109,4 @@ body {
 
 .invert {
     filter: invert(1);
-}
-
-footer {
-    flex-direction: row;
-    display: flex;
-    justify-content: space-between;
-    background-color: var(--footer-bg);
-    padding: 0.5rem 1rem;
-    align-items: center;
-}
-
-
-footer ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
-    justify-content: end;
-
-    display: flex;
-    gap: 1.5rem;
-}
-
-footer img {
-    display: block;
-    width: 32px;
-    height: 32px;
-
-    opacity: 100%;
-}
-
-footer nav {
-    display: inline;
-    margin: 0;
-    text-align: center;
-}
-
-footer a {
-    display: block;
-}
-
-footer img:hover {
-    opacity: 70%;
-}
-
-
-.copyright {
-    color: white;
-    display: inline;
 }
