@@ -18,9 +18,10 @@ function addHeaderAndFooter() {
     const header = document.createElement("header");
     header.innerHTML = `
     <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
+      <a href="/">Home</a>
+      <a href="/about">About</a>
     </nav>
+    <br>
     `;
 
     document.body.insertBefore(header, document.body.firstChild);
@@ -33,9 +34,9 @@ function addHeaderAndFooter() {
     <nav>
       <ul>
         <li> <a target="_blank" rel="noopener noreferrer" href="mailto:contact@alexcogames.com"><img class="invert"
-              src="images/external_sites/email_icon.svg" alt="Email icon" /></a></li>
+              src="/images/external_sites/email_icon.svg" alt="Email icon" /></a></li>
         <li> <a href="https://store.steampowered.com/curator/45637469">
-            <img src="images/external_sites/Steam_icon_logo.svg" alt="Steam logo" /></a></li>
+            <img src="/images/external_sites/Steam_icon_logo.svg" alt="Steam logo" /></a></li>
       </ul>
     </nav>`
 
@@ -49,5 +50,5 @@ function addHeaderAndFooter() {
 }
 
 
-addCss('global/global.css');
+addCss('/global/global.css');
 addHeaderAndFooter()
