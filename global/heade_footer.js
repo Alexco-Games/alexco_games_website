@@ -9,6 +9,10 @@ function addCss(fileName) {
 
     head.appendChild(link);
 }
+function addCopyrightYear() {
+    document.querySelectorAll('.copyright').forEach((element) =>
+        element.innerHTML = "Alexco Games © " + new Date().getFullYear())
+}
 function addHeaderAndFooter() {
 
     const header = document.createElement("header");
@@ -34,6 +38,8 @@ function addHeaderAndFooter() {
 
     document.addEventListener("DOMContentLoaded", () => {
         document.body.appendChild(footer);
+
+        addCopyrightYear()
     });
 
 

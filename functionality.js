@@ -1,6 +1,3 @@
-document.querySelectorAll('.copyright').forEach((element) =>
-    element.innerHTML = "Alexco Games © " + new Date().getFullYear())
-
 
 // carousel code (js, css): https://stackoverflow.com/a/75597468
 class Carousel {
