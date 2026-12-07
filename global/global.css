@@ -1,12 +1,29 @@
+:root {
+    --footer-bg: #333333;
+    --footer-height: 50px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
 body {
     display: grid;
-    min-height: 100vh;
+    min-height: 100%;
     margin: 0;
     grid-template-rows: auto 1fr auto;
     font-family: Verdana, sans-serif;
+    padding-bottom: var(--footer-height);
 }
 
 footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: var(--footer-height);
+
+
     flex-direction: row;
     display: flex;
     justify-content: space-between;
