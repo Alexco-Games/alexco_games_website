@@ -17,12 +17,14 @@ function addHeaderAndFooter() {
 
     const header = document.createElement("header");
     header.innerHTML = `
+    <a class = "h_img_link" href="/">
+        <img src="/images/full_logo.svg" ></img>
+    </a>
     <nav>
       <a href="/">Home</a>
       <a href="/about">About</a>
     </nav>
-    <br>
-    `;
+`;
 
     document.body.insertBefore(header, document.body.firstChild);
 
